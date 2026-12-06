@@ -1,0 +1,1 @@
+{"name":"aurum-local-audit","version":"1.0.0","private":true,"type":"module","description":"Fictional offline web security training target","scripts":{"start":"node server.mjs","test":"node --test tests/smoke.test.mjs"},"engines":{"node":">=20"}}
